@@ -1,7 +1,7 @@
 # CanteenGo – Praktikum Pemrograman Mobile 2
 
 **Nama**: _Bimo Anggara_  
-**NPM**: _085023006_  
+**NPM**: _085023015_  
 **Mata Kuliah**: _PRAKTIKUM PEMROGRAMAN MOBILE 2_
 
 
